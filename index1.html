@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <h1>
+        GreeksforGreeks Survey Form
+    </h1>
+    <!--Create Form-->
+    <form id="form">
+        <div class="form-control">
+            <label for="name" id="label-name">Name</label>
+            <input type="text" id="name" placeholder="Enter your name"/>
+        </div>
+        <div class="form-control">
+            <label for="email" id="label-email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email"/>
+        </div>
+        <div class="form-control">
+            <label for="age" id="label-age">Age</label>
+            <input type="text" id="age" placeholder="Enter your age"/>
+        </div>
+
+        <div class="form-control">
+            <label for="role" id="label-role">Which option best describes you?</label>
+            <select name="role" id="role">
+                <option Value="student">Student</option>
+                <option value="intern">Intern</option>
+                <option value="professional">Professional</option>
+
+            </select>
+        </div>
+        <div class="form-control">
+            <label> Would you recommend greeksforGreeks to a friend?</label>
+            <label for="recommed-1">
+                <input type="radio" id="recommed-1" name="recommed">Yes
+            </label>
+            <label for="recommed-2">
+                <input type="radio" id="recommed-2" name="recommed">No
+            </label>
+        </div>
+        <div class="form-control">
+            <label>Languages and Frameworks known
+                <small>(check all that apply)</small>
+            </label>
+            <label for="inp-1">
+                <input type="checkbox" name="inp">C
+            </label>
+            <label for="inp-2">
+                <input type="checkbox" name="inp">C++
+            </label>
+            <label for="inp-3">
+                <input type="checkbox" name="inp">java
+            </label>
+            <label for="inp-4">
+                <input type="checkbox" name="inp">Python
+            </label>
+        </div>
+        <div class="form-control">
+            <label for="comment">Any comment or suggestions</label>
+            <textarea for="comment" id="comment" placeholder="Enter your Comment here"></textarea>
+        </div>
+        <button type="submit" value="submit">Submit</button>
+    </form>
+</body>
+</html>
